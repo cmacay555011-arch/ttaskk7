@@ -1,0 +1,75 @@
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 80px 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8fafc;
+    color: #111827;
+}
+
+.navbar {
+    background-color: #111827 !important;
+}
+
+#home {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    display: flex;
+    align-items: center;
+}
+
+#home .btn {
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-weight: 600;
+}
+
+.profile-img {
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.skill-card {
+    font-weight: 600;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+}
+
+.card-img-top {
+    border-radius: 15px 15px 0 0;
+}
+
+#contact {
+    background: #020617;
+}
+
+footer {
+    background: #020617;
+}
